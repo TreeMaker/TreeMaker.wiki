@@ -3,5 +3,5 @@ Welcome to the TreeMaker wiki! The source of a lot of TreeMaker working knowledg
 Here you'll find everything from a quick start guide to directions on how to obtain the necessary computing accounts to be productive.
 
 # Quick Start Guides
-
+* [Prerequisites](#Prerequisites)
 # Account Procurement
