@@ -13,11 +13,16 @@ cp /home/aperloff/assignmentsV18/`whoami`/.prodconfig .
 ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
 python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
 ```
-3. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
+3. Copy and edit a global configuration file:
+```bash
+cp /home/aperloff/.prodconfig ~/.prodconfig
+```
+Edit the file to contain your username rather than `aperloff`.
+4. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
 ```bash
 ./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18/`whoami`
 ```
-4. Prepare and submit the assigned jobs:
+5. Prepare and submit the assigned jobs:
 ```bash
 python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18/`whoami`/
 python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18/`whoami`/
