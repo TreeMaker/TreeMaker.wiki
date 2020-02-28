@@ -3,5 +3,11 @@ Welcome to the TreeMaker wiki! The source of a lot of TreeMaker working knowledg
 Here you'll find everything from a quick start guide to directions on how to obtain the necessary computing accounts to be productive.
 
 # Quick Start Guides
+`Note:` The quick start guide will assume that the user is working on CMS Connect, but that isn't necessarily required. TreeMaker ntuple production jobs can be submitted to any system with condor batch submission. However, all of the prerequisite setup must still be performed. The directions below should be trivially modifiable by changing the login node and the path to the CMSSW directory.
+
 * [Prerequisites](https://github.com/TreeMaker/TreeMaker/wiki/Prerequisites)
+* [Setup the Software Stack](https://github.com/TreeMaker/TreeMaker/wiki/Setup_the_Software_Stack)
+* [Prepare \& Submit Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs)
+* [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring_the_Jobs)
+
 # Account Procurement
