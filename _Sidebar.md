@@ -1,5 +1,5 @@
 - [Home](./Home.md)
-- Quick Start Guide
+- Quick Start Guides
   - [Prerequisites](./Prerequisites.md)
   - [Setup the Software Stack](./Setup%20the%20Software%20Stack.md)
   - [Prepare and Submit Jobs](./Prepare%20and%20Submit%20Jobs.md)
