@@ -10,9 +10,9 @@ In addition, the user is expected to ...
 2. have a CERN grid certificate
 3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login.uscms.org), then you can follow the directions in the [CMS Connect Handbook](https://ci-connect.atlassian.net/wiki/spaces/CMS/pages/23691271/Proxy+Certificates).
 4. have uploaded an ssh key from the working server (i.e .CMS Connect) to GitHub
-5. make sure you have permission to write to the lpcsusyhad FNAL EOS area. First, you will want to make sure you are a part of the `lpcsusyhad` group. To do so, run the following command, replacing `<username>` with your own:
+5. make sure you have permission to write to the lpcsusyhad FNAL EOS area. First, you will want to make sure you are a part of the `lpcsusyhad` group. To do so, run the following command:
 ```bash
-getent group | grep "lpcsusyhad:" | grep -o <username>
+getent group | grep "lpcsusyhad:" | grep -o `whoami`
 ```
 If you are not part of the `lpcsusyhad` group, then you will need to make a request on the [LPC Service Portal](https://fermi.service-now.com/lpc/?id=lpc_index). Click on the "Modify Account on LPC Collaborative Group: Add/Remove Account to LPC Collaborative Group" link and fill out the form. Once you are added to the group, run the following command to make sure you have permission to write to the group area.
 ```bash
