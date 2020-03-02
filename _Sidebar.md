@@ -1,6 +1,6 @@
 - [Home](./Home.md)
 - Quick Start Guides
-  - [Prerequisites](./Prerequisites.md)
-  - [Setup the Software Stack](./Setup%20the%20Software%20Stack.md)
-  - [Prepare and Submit Jobs](./Prepare%20and%20Submit%20Jobs.md)
-  - [Monitoring the Jobs](./Monitoring%20the%20Jobs.md)
+  - [Prerequisites](./Prerequisites)
+  - [Setup the Software Stack](./Setup%20the%20Software%20Stack)
+  - [Prepare and Submit Jobs](./Prepare%20and%20Submit%20Jobs)
+  - [Monitoring the Jobs](./Monitoring%20the%20Jobs)
