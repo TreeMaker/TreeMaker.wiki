@@ -8,9 +8,13 @@ The quick-start guide will assume that the user has certain accounts and has per
 In addition, the user is expected to ...
 1. be registered in the CMS VO
 2. have a CERN grid certificate
-3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect)
+3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login.uscms.org), then you can follow the directions in the [CMS Connect Handbook](https://ci-connect.atlassian.net/wiki/spaces/CMS/pages/23691271/Proxy+Certificates).
 4. have uploaded an ssh key from the working server (i.e .CMS Connect) to GitHub
-5. make sure you have permission to write to the lpcsusyhad FNAL EOS area. To do so, run the following command:
+5. make sure you have permission to write to the lpcsusyhad FNAL EOS area. First, you will want to make sure you are a part of the `lpcsusyhad` group. To do so, run the following command, replacing `<username>` with your own:
+```bash
+getent group | grep "lpcsusyhad:" | grep -o <username>
+```
+If you are not part of the `lpcsusyhad` group, then you will need to make a request on the [LPC Service Portal](https://fermi.service-now.com/lpc/?id=lpc_index). Click on the "Modify Account on LPC Collaborative Group: Add/Remove Account to LPC Collaborative Group" link and fill out the form. Once you are added to the group, run the following command to make sure you have permission to write to the group area.
 ```bash
 crab checkwrite --site=T3_US_FNALLPC --lfn=/store/group/lpcsusyhad
 ```
@@ -19,9 +23,8 @@ If this does not run successfully, then you may have to make a request to map yo
 People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in 'Account Procurement' section of the wiki.
 
 There are some CMS Connect specific setup procedures:
-1. Make sure you have loaded your grid certificate onto login.uscms.org
-2. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
-3. Please add the following line in your .bashrc file:
+1. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
+2. Please add the following line in your .bashrc file:
 ```bash
 export X509_USER_PROXY=$HOME/tmp/x509up
 ```
