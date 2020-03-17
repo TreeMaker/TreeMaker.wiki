@@ -1,0 +1,34 @@
+1. Log into CMS Connect and go to your working area (replace [username] with your CMS Connect username):
+```bash
+ssh [username]@login.uscms.org
+cd /local-scratch/`whoami`/CMSSW_10_2_11_patch1/src/
+cmsenv
+cd TreeMaker/Production/test
+```
+
+2. Setup for job submission:
+```bash
+./lnbatch.sh myProd
+cd myProd
+cp /home/aperloff/assignmentsV18e/`whoami`/.prodconfig .
+ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
+python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
+```
+
+3. Copy and edit a global configuration file:
+```bash
+cp /home/aperloff/.prodconfig ~/.prodconfig
+```
+Edit the file to contain your username rather than `aperloff`.
+
+4. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
+```bash
+./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`
+```
+
+5. Prepare and submit the assigned jobs:
+```bash
+python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -a emerging=True,deepAK8=False,deepDoubleB=False,doZinv=False
+python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -a emerging=True,deepAK8=False,deepDoubleB=False,doZinv=False
+```
+Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.

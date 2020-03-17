@@ -7,7 +7,9 @@ Here you'll find everything from a quick start guide to directions on how to obt
 
 * [Prerequisites](https://github.com/TreeMaker/TreeMaker/wiki/Prerequisites)
 * [Setup the Software Stack](https://github.com/TreeMaker/TreeMaker/wiki/Setup_the_Software_Stack)
-* [Prepare \& Submit Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs)
+* Prepare \& Submit Jobs
+  * [Standard](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs)
+  * [Emerging Jets Analysis](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs_EMJ_Analysis)
 * [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring_the_Jobs)
 
 # Account Procurement
