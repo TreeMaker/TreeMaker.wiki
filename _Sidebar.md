@@ -1,6 +1,8 @@
-- [Home](./Home.md)
+- [Home](./Home)
 - Quick Start Guides
   - [Prerequisites](./Prerequisites)
   - [Setup the Software Stack](./Setup%20the%20Software%20Stack)
-  - [Prepare and Submit Jobs](./Prepare%20and%20Submit%20Jobs)
+  - Prepare and Submit Jobs
+    - [Standard](./Prepare%20and%20Submit%20Jobs)
+    - [Emerging Jets Analysis](./Prepare%20and%20Submit%20Jobs%20EMJ%20Analysis)
   - [Monitoring the Jobs](./Monitoring%20the%20Jobs)
