@@ -2,7 +2,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
 
 1. Log into CMS Connect (replace [username] with your CMS Connect username):
 ```bash
-ssh [username]@login.uscms.org
+ssh [username]@login-el7.uscms.org
 ```
 2. Make a working directory:
 ```bash
@@ -13,7 +13,7 @@ mkdir -p /local-scratch/`whoami`/; cd /local-scratch/`whoami`/
 wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_2017/setup.sh
 chmod +x setup.sh
 ./setup.sh
-cd CMSSW_10_2_11_patch1/src/
+cd CMSSW_10_2_21/src/
 cmsenv
 cd TreeMaker/Production/test
 ```

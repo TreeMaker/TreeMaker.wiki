@@ -8,7 +8,7 @@ The quick-start guide will assume that the user has certain accounts and has per
 In addition, the user is expected to ...
 1. be registered in the CMS VO
 2. have a CERN grid certificate
-3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login.uscms.org), then you can follow the directions in the [CMS Connect Handbook](https://ci-connect.atlassian.net/wiki/spaces/CMS/pages/23691271/Proxy+Certificates).
+3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login-el7.uscms.org), then you can follow the directions in the [CMS Connect Handbook](https://ci-connect.atlassian.net/wiki/spaces/CMS/pages/23691271/Proxy+Certificates).
 4. have uploaded an ssh key from the working server (i.e .CMS Connect) to GitHub
 5. make sure you have permission to write to the lpcsusyhad FNAL EOS area. First, you will want to make sure you are a part of the `lpcsusyhad` group. To do so, run the following command:
 ```bash
