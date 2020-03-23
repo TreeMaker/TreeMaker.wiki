@@ -32,8 +32,12 @@ You can omit the `MY_UID` and `MY_GID` parts if you don't care about the UID and
 cd CMSSW_10_2_21/src/
 cmsenv
 ```
+Depending upon your setup, you may need to get a grid proxy. Assuming you have setup your `~/.globus/` folder with the necessary files and permissions you can use the following command:
+```bash
+voms-proxy-init
+```
 4. Run the integration test:
 ```bash
 cd TreeMaker/Production/test
-python unitTest.py test=1 run=True
+python unitTest.py test=15 run=True
 ```
