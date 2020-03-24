@@ -2,7 +2,7 @@ A Docker image which contains the TreeMaker setup has been created. This image w
 
 | **Current CI Status** | **Docker Registry** |
 | :---                  | :---                |
-| ![Docker Image CI](https://github.com/aperloff/TreeMaker/workflows/Docker%20Image%20CI/badge.svg) | [link](https://hub.docker.com/repository/docker/treemaker/treemaker) |
+| ![Docker Image CI](https://github.com/TreeMaker/TreeMaker/workflows/Docker%20Image%20CI/badge.svg) | [link](https://hub.docker.com/repository/docker/treemaker/treemaker) |
 
 A non-exhaustive list of features of this image are as follows:
 1. Based on [Scientific Linux 7](https://hub.docker.com/r/scientificlinux/sl)
