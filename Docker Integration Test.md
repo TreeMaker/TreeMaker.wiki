@@ -1,5 +1,9 @@
 A Docker image which contains the TreeMaker setup has been created. This image will allow to a reproducible setup and the ability to use TreeMaker as a ServiceX transformer. The container is built upon the [cms-cvmfs-docker:light](https://hub.docker.com/repository/docker/aperloff/cms-cvmfs-docker) image, which is itself built upon a [Scientific Linux 7](https://hub.docker.com/r/scientificlinux/sl) image.
 
+| **Current CI Status** | **Docker Registry** |
+| :---                  | :---                |
+| ![Docker Image CI](https://github.com/aperloff/TreeMaker/workflows/Docker%20Image%20CI/badge.svg) | [link](https://hub.docker.com/repository/docker/treemaker/treemaker) |
+
 A non-exhaustive list of features of this image are as follows:
 1. Based on [Scientific Linux 7](https://hub.docker.com/r/scientificlinux/sl)
 2. Capable of mounting multiple CernVM File System (CVMFS) directories:
