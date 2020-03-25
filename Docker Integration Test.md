@@ -43,10 +43,10 @@ voms-proxy-init
 4. Run the integration test:
 ```bash
 cd TreeMaker/Production/test
-python unitTest.py test=15 run=True
+python unitTest.py test=16 run=True
 ```
 A CMS Open Data version of the integration test can be run using the commands:
 ```bash
 wget https://cernbox.cern.ch/index.php/s/5DRVyX4Z9EertGa/download -O eos.opendata.cms.MonteCarlo2016.RunIISummer16MiniAODv2.QCD_Pt_600to800_TuneCUETP8M1_13TeV_pythia8.MINIAODSIM.PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1.70000.0048131D-3CB3-E611-813A-001E67DFFB31_100evt.root
-python unitTest.py test=25 run=True scenario=Summer16 dataset=file:eos.opendata.cms.MonteCarlo2016.RunIISummer16MiniAODv2.QCD_Pt_600to800_TuneCUETP8M1_13TeV_pythia8.MINIAODSIM.PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1.70000.0048131D-3CB3-E611-813A-001E67DFFB31_100evt.root name=Summer16.QCD_Pt_600to800_TuneCUETP8M1_13TeV_pythia8_opendata
+python unitTest.py test=0 run=True scenario=Summer16 dataset=file:eos.opendata.cms.MonteCarlo2016.RunIISummer16MiniAODv2.QCD_Pt_600to800_TuneCUETP8M1_13TeV_pythia8.MINIAODSIM.PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1.70000.0048131D-3CB3-E611-813A-001E67DFFB31_100evt.root name=Summer16.QCD_Pt_600to800_TuneCUETP8M1_13TeV_pythia8_opendata
 ```
