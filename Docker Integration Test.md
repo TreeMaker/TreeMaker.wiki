@@ -17,18 +17,18 @@ A non-exhaustive list of features of this image are as follows:
 3. The ability to set the UID and GID of the `cmsuser` inside the container
 4. [setup.sh](https://github.com/aperloff/TreeMaker/blob/Run2_2017/setup.sh) has been run within /home/cmsuser/, setting up a CMSSW_10_2_21 release and all of the associated TreeMaker software
 5. There are two versions of the image:
-   - The CVMFS cache has been cleared (tag: latest)
-   - The CVMFS cache contains the pieces needed to run an integration test (tag: cached)
+   - The CVMFS cache has been cleared (tag: Run2_2017-latest)
+   - The CVMFS cache contains the pieces needed to run an integration test (tag: Run2_2017-cached)
 
 Here you will find a minimal set of instructions on how to run a container. This is not meant to be an exhaustive list of directions for every computer setup and use-case.
 
 1. Pull the most recent image:
 ```bash
-docker pull treemaker/treemaker:latest
+docker pull treemaker/treemaker:Run2_2017-latest
 ```
 2. Run a docker container using this image:
 ```bash
-docker run --rm -it -P --device /dev/fuse --cap-add SYS_ADMIN -e CVMFS_MOUNTS="cms.cern.ch oasis.opensciencegrid.org" -e MY_UID=`id -u` -e MY_GID=`id -g` -v ~/.globus/:/home/cmsuser/.globus/ --name treemaker treemaker/treemaker:latest
+docker run --rm -it -P --device /dev/fuse --cap-add SYS_ADMIN -e CVMFS_MOUNTS="cms.cern.ch oasis.opensciencegrid.org" -e MY_UID=`id -u` -e MY_GID=`id -g` -v ~/.globus/:/home/cmsuser/.globus/ --name treemaker treemaker/treemaker:Run2_2017-latest
 ```
 You can omit the `MY_UID` and `MY_GID` parts if you don't care about the UID and GID of the user in the container. You can omit the `.globus` mount if the grid proxy will be provided by some other method. If you will be providing the grid proxy without using `voms-proxy-init`, then it is likely you can omit the `oasis.opensciencegrid.org` CVMFS mount.
 3. Setup the CMSSW environment:
