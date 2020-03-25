@@ -17,8 +17,8 @@ A non-exhaustive list of features of this image are as follows:
 3. The ability to set the UID and GID of the `cmsuser` inside the container
 4. [setup.sh](https://github.com/aperloff/TreeMaker/blob/Run2_2017/setup.sh) has been run within /home/cmsuser/, setting up a CMSSW_10_2_21 release and all of the associated TreeMaker software
 5. There are two versions of the image:
-   - The CVMFS cache has been cleared (tag: Run2_2017-latest)
-   - The CVMFS cache contains the pieces needed to run an integration test (tag: Run2_2017-cached)
+   - The CVMFS cache has been cleared (tag: Run2_2017-latest).
+   - The CVMFS cache contains the pieces needed to run an integration test (tag: Run2_2017-cached). This image is quite a bit bigger than the version where the cache has been cleared.
 
 Here you will find a minimal set of instructions on how to run a container. This is not meant to be an exhaustive list of directions for every computer setup and use-case.
 
