@@ -12,4 +12,7 @@ Here you'll find everything from a quick start guide to directions on how to obt
   * [Emerging Jets Analysis](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs_EMJ_Analysis)
 * [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring_the_Jobs)
 
+# Docker Containers
+Information about running integration tests and doing other TreeMaker related work within a Docker container can be found [here](https://github.com/TreeMaker/TreeMaker/wiki/Docker%20Integration%20Test).
+
 # Account Procurement
