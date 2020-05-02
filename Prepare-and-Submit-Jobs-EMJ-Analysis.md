@@ -28,7 +28,7 @@ Edit the file to contain your username rather than `aperloff`.
 
 5. Prepare and submit the assigned jobs:
 ```bash
-python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
-python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
+python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
+python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV18e/`whoami`/ -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
 ```
 Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
