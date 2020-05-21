@@ -62,3 +62,16 @@ System                  3                   3
 
 dropped waiting message count 0
 ```
+
+## FAQs ##
+### What if I've already setup my CMSSW release and now there are updates to the TreeMaker and/or CondorProduction software? ###
+This can happen occasionally due to bug fixes or new features. In order to update an existing software stack, run the following commands:
+```bash
+cd ${CMSSW_BASE}/src/Condor/Production/
+git pull origin master
+cd ${CMSSW_BASE}/src/TreeMaker/
+git pull origin Run2_2017
+cd ${CMSSW_BASE}/src/
+scram b -j 8
+cd ${CMSSW_BASE}/src/TreeMaker/Production/test/myProd/
+```
