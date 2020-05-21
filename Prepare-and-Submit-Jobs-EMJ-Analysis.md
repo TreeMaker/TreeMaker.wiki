@@ -28,7 +28,7 @@ Edit the file to contain your username rather than `aperloff`.
 
 5. Prepare and submit the assigned jobs:
 ```bash
-python submitJobs.py -p -o gsiftp://gridftp-hadoop.colorado.edu/mnt/hadoop/store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/ -k --cpus 4 -t root://hepxrd01.colorado.edu:1094//store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/`whoami`/ -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
-python submitJobs.py -s -o gsiftp://gridftp-hadoop.colorado.edu/mnt/hadoop/store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/ -k --cpus 4 -t root://hepxrd01.colorado.edu:1094//store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/`whoami`/ -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
+python submitJobs.py -p -o gsiftp://gridftp-hadoop.colorado.edu/mnt/hadoop/store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/ -k --cpus 4 -t root://hepxrd01.colorado.edu:1094//store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/`whoami`/ --no-queue-arg -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
+python submitJobs.py -s -o gsiftp://gridftp-hadoop.colorado.edu/mnt/hadoop/store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/ -k --cpus 4 -t root://hepxrd01.colorado.edu:1094//store/user/aperloff/ExoEMJAnalysis2020/Run2ProductionV18e/`whoami`/ --no-queue-arg -f -A "emerging=True deepAK8=False deepDoubleB=False doZinv=False nestedVectors=False"
 ```
 Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
