@@ -17,7 +17,11 @@ cd CMSSW_10_2_21/src/
 cmsenv
 cd TreeMaker/Production/test
 ```
-4. Run a unit test and make sure it completes successfully:
+4. Get a grid proxy
+```bash
+voms-proxy-init -voms cms --valid 168:00
+```
+5. Run a unit test and make sure it completes successfully:
 ```bash
 python unitTest.py test=1 run=True
 ```
