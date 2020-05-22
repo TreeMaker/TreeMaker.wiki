@@ -6,11 +6,11 @@ Here you'll find everything from a quick start guide to directions on how to obt
 `Note:` The quick start guide will assume that the user is working on CMS Connect, but that isn't necessarily required. TreeMaker ntuple production jobs can be submitted to any system with condor batch submission. However, all of the prerequisite setup must still be performed. The directions below should be trivially modifiable by changing the login node and the path to the CMSSW directory.
 
 * [Prerequisites](https://github.com/TreeMaker/TreeMaker/wiki/Prerequisites)
-* [Setup the Software Stack](https://github.com/TreeMaker/TreeMaker/wiki/Setup_the_Software_Stack)
+* [Setup the Software Stack](https://github.com/TreeMaker/TreeMaker/wiki/Setup%20the%20Software%20Stack)
 * Prepare \& Submit Jobs
-  * [Standard](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs)
-  * [Emerging Jets Analysis](https://github.com/TreeMaker/TreeMaker/wiki/Prepare_and_Submit_Jobs_EMJ_Analysis)
-* [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring_the_Jobs)
+  * [Standard](https://github.com/TreeMaker/TreeMaker/wiki/Prepare%20and%20Submit%20Jobs)
+  * [Emerging Jets Analysis](https://github.com/TreeMaker/TreeMaker/wiki/Prepare%20and%20Submit%20Jobs%20EMJ%20Analysis)
+* [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring%20the%20Jobs)
 
 # Docker Containers
 Information about running integration tests and doing other TreeMaker related work within a Docker container can be found [here](https://github.com/TreeMaker/TreeMaker/wiki/Docker%20Integration%20Test).
