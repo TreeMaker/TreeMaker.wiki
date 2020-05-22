@@ -7,7 +7,7 @@ cd TreeMaker/Production/test/myProd
 ```
 2. As often as you prefer (at least several times per day), check on the status of the jobs:
 ```bash
-condor_q `whoami` | tail -n 1
+condor_q `whoami` -totals
 ```
 3. If there are any held jobs, check why they are held:
 ```bash
