@@ -9,6 +9,8 @@ cd TreeMaker/Production/test
 2. Setup for job submission:
 ```bash
 ./lnbatch.sh myProd
+unlink myProd/CACHEDIR.TAG
+cp condorSub/CACHEDIR.TAG myProd/
 cd myProd
 cp /home/aperloff/assignmentsV18/`whoami`/.prodconfig .
 ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
