@@ -1,7 +1,7 @@
 1. Log into CMS Connect and go to your working area (replace [username] with your CMS Connect username):
 ```bash
 ssh [username]@login-el7.uscms.org
-cd /local-scratch/`whoami`/CMSSW_10_2_21/src/
+cd /local-scratch/`whoami`/CMSSW_10_6_29_patch1/src/
 cmsenv
 cd TreeMaker/Production/test/myProd
 ```
