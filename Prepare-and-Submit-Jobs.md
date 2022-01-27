@@ -9,7 +9,6 @@ cd TreeMaker/Production/test
 2. Setup for job submission:
 ```bash
 ./lnbatch.sh myProd
-unlink myProd/CACHEDIR.TAG
 cp condorSub/CACHEDIR.TAG myProd/
 cd myProd
 cp /scratch/jhiltbrand/assignmentsV20/`whoami`/.prodconfig .
