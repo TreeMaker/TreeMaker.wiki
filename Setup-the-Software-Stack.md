@@ -67,6 +67,11 @@ System                  3                   3
 dropped waiting message count 0
 ```
 
+6. Clean up the unit test files:
+```
+rm $CMSSW_BASE/src/TreeMaker/Production/test/Summer20UL16.TTToSemiLeptonic*
+```
+
 ## FAQs ##
 ### What if I've already setup my CMSSW release and now there are updates to the TreeMaker and/or CondorProduction software? ###
 This can happen occasionally due to bug fixes or new features. In order to update an existing software stack, run the following commands:
