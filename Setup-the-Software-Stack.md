@@ -10,10 +10,10 @@ mkdir -p /local-scratch/`whoami`/; cd /local-scratch/`whoami`/
 ```
 3. Follow the TreeMaker installation [instructions](https://github.com/aperloff/TreeMaker#instructions):
 ```bash
-wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_2017/setup.sh
+wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_UL/setup.sh
 chmod +x setup.sh
 ./setup.sh
-cd CMSSW_10_2_21/src/
+cd CMSSW_10_6_29_patch1/src/
 cmsenv
 cd TreeMaker/Production/test
 ```
@@ -74,7 +74,7 @@ This can happen occasionally due to bug fixes or new features. In order to updat
 cd ${CMSSW_BASE}/src/Condor/Production/
 git pull origin master
 cd ${CMSSW_BASE}/src/TreeMaker/
-git pull origin Run2_2017
+git pull origin Run2_UL
 cd ${CMSSW_BASE}/src/
 scram b -j 8
 cd ${CMSSW_BASE}/src/TreeMaker/Production/test/myProd/
