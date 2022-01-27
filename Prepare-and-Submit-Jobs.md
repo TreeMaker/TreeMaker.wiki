@@ -19,7 +19,7 @@ python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
 
 3. Copy and edit a global configuration file:
 ```bash
-cp /home/jhiltbrand/.prodconfig ~/.prodconfig
+cp /scratch/jhiltbrand/.prodconfig ~/.prodconfig
 ```
 Edit the file to contain your username rather than `jhiltbrand`.
 
