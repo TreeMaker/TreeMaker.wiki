@@ -7,9 +7,7 @@ Here you'll find everything from a quick start guide to directions on how to obt
 
 * [Prerequisites](https://github.com/TreeMaker/TreeMaker/wiki/Prerequisites)
 * [Setup the Software Stack](https://github.com/TreeMaker/TreeMaker/wiki/Setup%20the%20Software%20Stack)
-* Prepare \& Submit Jobs
-  * [Standard](https://github.com/TreeMaker/TreeMaker/wiki/Prepare%20and%20Submit%20Jobs)
-  * [Emerging Jets Analysis](https://github.com/TreeMaker/TreeMaker/wiki/Prepare%20and%20Submit%20Jobs%20EMJ%20Analysis)
+* [Prepare \& Submit Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Prepare%20and%20Submit%20Jobs)
 * [Monitoring the Jobs](https://github.com/TreeMaker/TreeMaker/wiki/Monitoring%20the%20Jobs)
 
 # Docker Containers
