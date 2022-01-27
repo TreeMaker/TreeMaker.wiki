@@ -12,16 +12,16 @@ cd TreeMaker/Production/test
 unlink myProd/CACHEDIR.TAG
 cp condorSub/CACHEDIR.TAG myProd/
 cd myProd
-cp /home/jhiltbrand/assignmentsV20/`whoami`/.prodconfig .
+cp /scratch/jhiltbrand/assignmentsV20/`whoami`/.prodconfig .
 ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
 python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
 ```
 
 3. Copy and edit a global configuration file:
 ```bash
-cp /home/aperloff/.prodconfig ~/.prodconfig
+cp /home/jhiltbrand/.prodconfig ~/.prodconfig
 ```
-Edit the file to contain your username rather than `aperloff`.
+Edit the file to contain your username rather than `jhiltbrand`.
 
 4. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
 ```bash
