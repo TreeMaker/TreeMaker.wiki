@@ -23,7 +23,7 @@ voms-proxy-init -voms cms --valid 168:00
 ```
 5. Run a unit test and make sure it completes successfully:
 ```bash
-python unitTest.py test=1 run=True
+python unitTest.py test=1 run=True fork=False clean=True log=False
 ```
 A successful output will finish with something like:
 ```bash
@@ -65,11 +65,6 @@ Warning                 3                   3
 System                  3                   3
 
 dropped waiting message count 0
-```
-
-6. Clean up the unit test files:
-```
-rm $CMSSW_BASE/src/TreeMaker/Production/test/Summer20UL16.TTToSemiLeptonic*
 ```
 
 ## FAQs ##
