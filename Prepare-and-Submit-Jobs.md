@@ -10,7 +10,7 @@ cd TreeMaker/Production/test
 ```bash
 ./lnbatch.sh myProd
 cd myProd
-cp /scratch/jhiltbrand/assignmentsV20/`whoami`/.prodconfig .
+cp /scratch/pedrok/assignmentsV20v2/`whoami`/.prodconfig .
 ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
 python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
 ```
@@ -22,7 +22,7 @@ python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
 
 4. Prepare and submit the assigned jobs:
 ```bash
-python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20/`whoami`/ --no-queue-arg
-python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20/`whoami`/ --no-queue-arg
+python submitJobs.py -p -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20/`whoami`/ -f --no-queue-arg
+python submitJobs.py -s -o root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20 -k --cpus 4 -t root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20/`whoami`/ -f --no-queue-arg
 ```
 Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
