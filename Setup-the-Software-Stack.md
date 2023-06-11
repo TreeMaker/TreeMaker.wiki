@@ -79,4 +79,4 @@ cd ${CMSSW_BASE}/src/
 scram b -j 8
 cd ${CMSSW_BASE}/src/TreeMaker/Production/test/myProd/
 ```
-Remember to remake and store the CMSSW tarball using `checkVomsTar.sh` so that the jobs pick up the new software. More information about this command can be found in one of the "Prepare and Submit Jobs" sections.
+Remember to remake and store the CMSSW tarball using `checkVomsTar.sh` so that the jobs pick up the new software. More information about this command can be found in [[Prepare and Submit Jobs]] (step 3).
