@@ -12,7 +12,7 @@ mkdir -p /local-scratch/`whoami`/; cd /local-scratch/`whoami`/
 ```bash
 wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_UL/setup.sh
 chmod +x setup.sh
-./setup.sh
+./setup.sh -b Run2_UL_v20.5.2
 cd CMSSW_10_6_29_patch1/src/
 cmsenv
 cd TreeMaker/Production/test
