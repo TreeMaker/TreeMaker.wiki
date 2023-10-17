@@ -12,7 +12,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```bash
     wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_UL/setup.sh
     chmod +x setup.sh
-    ./setup.sh -b Run2_UL_v20.5.2
+    ./setup.sh -b Run2_UL_v20.5.3
     cd CMSSW_10_6_29_patch1/src/
     cmsenv
     cd TreeMaker/Production/test
