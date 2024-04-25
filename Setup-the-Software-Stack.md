@@ -6,7 +6,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```
 2. Make a working directory:
     ```bash
-    mkdir -p /local-scratch/`whoami`/; cd /local-scratch/`whoami`/
+    mkdir -p /scratch/`whoami`/; cd /scratch/`whoami`/
     ```
 3. Follow the TreeMaker installation [instructions](https://github.com/aperloff/TreeMaker#instructions):
     ```bash
