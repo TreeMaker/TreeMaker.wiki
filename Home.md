@@ -14,3 +14,5 @@ Here you'll find everything from a quick start guide to directions on how to obt
 Information about running integration tests and doing other TreeMaker related work within a Docker container can be found [here](https://github.com/TreeMaker/TreeMaker/wiki/Docker%20Integration%20Test).
 
 # Account Procurement
+* LPC: https://uscms.org/uscms_at_work/computing/getstarted/index.shtml
+* CMS connect: https://connect.uscms.org/
