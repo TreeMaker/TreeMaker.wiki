@@ -11,8 +11,6 @@
     ./lnbatch.sh myProd
     cd myProd
     cp /scratch/pedrok/assignmentsV20v6/`whoami`.prodconfig .prodconfig
-    ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
-    python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
     ```
 
 3. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
