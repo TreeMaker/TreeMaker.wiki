@@ -10,7 +10,7 @@
     ```bash
     ./lnbatch.sh myProd
     cd myProd
-    cp /scratch/pedrok/assignmentsV20v5/`whoami`.prodconfig .prodconfig
+    cp /scratch/pedrok/assignmentsV20v6/`whoami`.prodconfig .prodconfig
     ln -s $CMSSW_BASE/src/Condor/Production/python/manageJobs.py .
     python $CMSSW_BASE/src/Condor/Production/python/cacheAll.py
     ```
