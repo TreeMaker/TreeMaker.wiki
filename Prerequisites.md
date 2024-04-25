@@ -20,7 +20,7 @@ In addition, the user is expected to ...
     ```
     If this does not run successfully, then you may have to make a request to map your grid certificate to FNAL. You can find directions on how to do this [here](https://uscms.org/uscms_at_work/computing/LPC/usingEOSAtLPC.shtml#checkEOS).
 
-People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in 'Account Procurement' section of the wiki.
+People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in the [['Account Procurement'|Home#account-procurement]] section of the wiki.
 
 There are some CMS Connect specific setup procedures:
 1. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
