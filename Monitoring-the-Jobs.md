@@ -13,7 +13,7 @@
     ```bash
     python manageJobs.py -howm -u `whoami`
     ```
-    It is important to cd to your myProd directory and run cmsenv before manageJobs.py, in order to pick up the proper configuration from your .prodconfig file. This specific command lists, for every held job (-h): the output log name (-o), why it is held (-w), and the site and machine where it ran (-m). If you see a large number of failed jobs at a specific site, it may be a "black hole". Please report this to the list so others can avoid it. Common error codes for xrootd failures are 84 and 85. Other exit codes most often indicate transient failures and can be ignored.
+    It is important to `cd` to your `myProd` directory and run `cmsenv` before `manageJobs.py`, in order to pick up the proper configuration from your `.prodconfig` file. This specific command lists, for every held job (`-h`): the output log name (`-o`), why it is held (`-w`), and the site and machine where it ran (`-m`). If you see a large number of failed jobs at a specific site, it may be a "black hole". Please report this to the list so others can avoid it. Common error codes for xrootd failures are 84 and 85. Other exit codes most often indicate transient failures and can be ignored.
 
 4. Release any held jobs to run again:
     ```bash
