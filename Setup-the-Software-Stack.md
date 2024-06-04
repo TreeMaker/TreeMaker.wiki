@@ -1,4 +1,4 @@
-You will only need to do this once per cluster. If you are on CMS Connect, remember that files on the /local-scratch disk will be removed if they are unused for 30 days.
+You will only need to do this once per cluster. If you are on CMS Connect, remember that files on the `/scratch` disk will be removed if they are unused for 30 days.
 
 1. Log into CMS Connect (replace [username] with your CMS Connect username):
     ```bash
@@ -8,7 +8,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```bash
     mkdir -p /scratch/`whoami`/; cd /scratch/`whoami`/
     ```
-3. Follow the TreeMaker installation [instructions](https://github.com/aperloff/TreeMaker#instructions):
+3. Follow the TreeMaker installation [instructions](https://github.com/TreeMaker/TreeMaker#instructions):
     ```bash
     wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_UL/setup.sh
     chmod +x setup.sh
