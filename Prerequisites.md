@@ -1,6 +1,6 @@
 The quick-start guide will assume that the user has certain accounts and has performed some standard setup procedures. The list of necessary accounts is:
 1. CERN Nice
-2. Fermilab LPC with 'lpcsusyhad' EOS group access
+2. Fermilab LPC with `lpcsusyhad` EOS group access
 3. GitHub
 4. CMS Connect (optional)
 
@@ -18,12 +18,23 @@ In addition, the user is expected to ...
     crab checkwrite --site=T3_US_FNALLPC --lfn=/store/group/lpcsusyhad
     ```
     If this does not run successfully, then you may have to make a request to map your grid certificate to FNAL. You can find directions on how to do this [here](https://uscms.org/uscms_at_work/computing/LPC/usingEOSAtLPC.shtml#checkEOS).
+6. install the `call_host` software (on whatever cluster will be used to submit jobs: cmslpc, CMS connect, etc.) as follows:
+   ```bash
+   cd ~/
+   git clone https://github.com/FNALLPC/lpc-scripts
+   ```
+   then add the following line to your `.bashrc`:
+   ```bash
+   source ~/lpc-scripts/call_host.sh
+   ```
+   then log out and log back in.
 
 People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in the [['Account Procurement'|Home#account-procurement]] section of the wiki.
 
 There are some CMS Connect specific setup procedures:
-1. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
-2. Please add the following line in your .bashrc file:
+1. Multi-factor authentication (MFA) is now required for ssh access. If you have not set this up yet: go to https://cms.ci-connect.net/, log in, go to "Profile" and follow the instructions in the bottom left. Wait 10-15 minutes for the server to update, and then make sure you can log in with the code.
+2. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
+3. Please add the following line in your .bashrc file:
     ```bash
     export X509_USER_PROXY=$HOME/tmp/x509up
     ```
