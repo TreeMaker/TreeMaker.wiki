@@ -1,10 +1,12 @@
-1. Log into CMS Connect and go to your working area (replace [username] with your CMS Connect username):
+1. Log into CMS Connect and go to your working area, inside the RHEL7 container (replace [username] with your CMS Connect username):
     ```bash
     ssh [username]@login-el7.uscms.org
+    cmssw-el7 --env "PERL5LIB=" --bind `readlink -f $HOME` --bind /scratch --bind /ospool --bind /cvmfs -- /bin/bash
     cd /scratch/`whoami`/CMSSW_10_6_29_patch1/src/
     cmsenv
     cd TreeMaker/Production/test
     ```
+    (If `condor` commands are not working, you may need to use `/bin/bash -l` at the end of the `cmssw-el7` command.)
 
 2. Setup for job submission:
     ```bash
