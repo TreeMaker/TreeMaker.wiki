@@ -4,11 +4,15 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```bash
     ssh [username]@login-el7.uscms.org
     ```
-2. Make a working directory:
+2. Enter the RHEL7 container:
+    ```bash
+    cmssw-el7 --env "PERL5LIB=" --bind `readlink -f $HOME` --bind /scratch --bind /ospool --bind /cvmfs -- /bin/bash
+    ```
+3. Make a working directory:
     ```bash
     mkdir -p /scratch/`whoami`/; cd /scratch/`whoami`/
     ```
-3. Follow the TreeMaker installation [instructions](https://github.com/TreeMaker/TreeMaker#instructions):
+4. Follow the TreeMaker installation [instructions](https://github.com/TreeMaker/TreeMaker#instructions):
     ```bash
     wget https://raw.githubusercontent.com/TreeMaker/TreeMaker/Run2_UL/setup.sh
     chmod +x setup.sh
@@ -17,11 +21,21 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     cmsenv
     cd TreeMaker/Production/test
     ```
-4. Get a grid proxy
+5. Get a grid proxy:
     ```bash
     voms-proxy-init -voms cms --valid 168:00
     ```
-5. Run a unit test and make sure it completes successfully:
+    and check that it can be found:
+    ```bash
+    echo $X509_USER_PROXY
+    ```
+    If this command doesn't print any output, do the following:
+    ```bash
+    mkdir -p ~/tmp
+    export X509_USER_PROXY=~/tmp/x509up
+    ```
+    then repeat step 4. You should put the line `export X509_USER_PROXY=~/tmp/x509up` in your `.bashrc` or `.bash_profile` (as described in [Prerequisites](https://github.com/TreeMaker/TreeMaker/wiki/Prerequisites)).
+6. Run a unit test and make sure it completes successfully:
     ```bash
     python unitTest.py test=1 run=True fork=False clean=True log=False
     ```
